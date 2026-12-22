@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Indigo Market — Marketing, made clearer.</title>
+  <meta name="description" content="Indigo Market helps teams plan, launch, and understand their marketing with clarity.">
+  <style>
+    :root{--blue:#0000ff;--ink:#111322;--muted:#656b7a;--line:#e8eaf2;--soft:#f6f7ff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff}
+    a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);z-index:5}
+    nav{display:flex;align-items:center;justify-content:space-between;width:100%}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px;letter-spacing:-.5px}
+    .logo{width:38px;height:38px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:900;letter-spacing:-1px}
+    .navlinks{display:flex;gap:28px;color:#555b6b;font-size:14px}.navlinks a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:10px;background:var(--blue);color:#fff;font-weight:700;font-size:14px;border:1px solid var(--blue);transition:.2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px #0000ff26}.btn.light{background:#fff;color:var(--blue)}
+    .hero{padding:94px 0 82px;background:radial-gradient(ellipse at 80% 15%,#eeeeff 0,transparent 38%),#fff}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);background:#f0f0ff;padding:8px 12px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-3.5px;max-width:760px;margin:24px 0 20px}
+    h1 span{color:var(--blue)}.lead{font-size:18px;line-height:1.7;color:var(--muted);max-width:610px;margin:0 0 30px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.micro{font-size:12px;color:#858a98;margin-top:18px}
+    .preview{margin-top:65px;border:1px solid #e4e6f1;border-radius:20px;padding:16px;background:#fff;box-shadow:0 24px 70px #171c4012}
+    .browser{height:24px;display:flex;gap:6px;align-items:center;padding-left:4px}.dot{height:7px;width:7px;border-radius:50%;background:#d8dbe5}
+    .dash{display:grid;grid-template-columns:190px 1fr;min-height:300px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+    .side{background:#fafaff;padding:22px 16px;border-right:1px solid var(--line)}.side strong{font-size:13px}.side p{font-size:11px;color:#8a8e9c;margin:22px 0 10px}
+    .side div{padding:10px;border-radius:7px;font-size:12px;color:#606678;margin:3px 0}.side .active{background:#ededff;color:var(--blue);font-weight:700}
+    .main{padding:25px}.main h3{margin:0;font-size:18px}.sub{font-size:12px;color:#8a8e9c;margin-top:6px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.stat{border:1px solid var(--line);padding:15px;border-radius:10px}.stat small{color:#858a98;font-size:11px}.stat b{display:block;font-size:23px;margin-top:8px}.up{color:#168b58;font-size:10px;margin-top:5px}
+    .chart{height:95px;margin-top:15px;border-radius:9px;background:linear-gradient(180deg,#f0f0ff,#fff);position:relative;overflow:hidden}
+    .chart svg{width:100%;height:100%}
+    section{padding:82px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head h2{font-size:clamp(30px,4vw,44px);letter-spacing:-1.6px;margin:0 0 12px}.section-head p{color:var(--muted);line-height:1.7;margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:16px;padding:25px;background:#fff}.ico{height:42px;width:42px;border-radius:12px;background:#eeeeff;color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:19px}.card h3{font-size:18px;margin:19px 0 9px}.card p{font-size:14px;line-height:1.7;color:var(--muted);margin:0}
+    .band{background:var(--soft);border-top:1px solid #ededff;border-bottom:1px solid #ededff}.band-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}.band h2{font-size:clamp(28px,4vw,40px);letter-spacing:-1.3px;margin:0 0 10px}.band p{color:var(--muted);margin:0;line-height:1.6}
+    footer{padding:30px 0;color:#7a7f8d;font-size:13px}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid var(--line);padding-top:24px}
+    @media(max-width:700px){.navlinks{display:none}.hero{padding:70px 0 55px}h1{letter-spacing:-2px}.dash{grid-template-columns:1fr}.side{display:none}.main{padding:17px}.stats{gap:7px}.stat{padding:10px}.stat b{font-size:18px}.cards{grid-template-columns:1fr}.band-inner{display:block}.band .btn{margin-top:22px}.foot{display:block}.foot span{display:block;margin-top:10px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#"><span class="logo">IM</span><span>Indigo Market</span></a>
+  <div class="navlinks"><a href="#platform">Platform</a><a href="#solutions">Solutions</a><a href="#about">About</a></div>
+  <a class="btn" href="#contact">Get started</a>
+</nav></div></header>
+<main>
+  <section class="hero"><div class="wrap">
+    <span class="eyebrow">Clarity for every campaign</span>
+    <h1>Marketing, <span>made clearer.</span></h1>
+    <p class="lead">Bring your marketing work into focus. Plan campaigns, understand performance, and make your next move with confidence — all in one clear workspace.</p>
+    <div class="actions"><a class="btn" href="#contact">Explore Indigo Market&nbsp; →</a><a class="btn light" href="#platform">See the platform</a></div>
+    <div class="micro">A clearer way to plan, manage, and grow.</div>
+    <div class="preview" id="platform"><div class="browser"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+      <div class="dash"><aside class="side"><strong>IM&nbsp; Indigo Market</strong><p>WORKSPACE</p><div class="active">◫ &nbsp; Overview</div><div>▤ &nbsp; Campaigns</div><div>◷ &nbsp; Analytics</div><div>⚙ &nbsp; Settings</div></aside>
+      <div class="main"><h3>Good morning, Creator</h3><div class="sub">Here’s your marketing overview.</div>
+        <div class="stats"><div class="stat"><small>Active campaigns</small><b>08</b><div class="up">Your workspace</div></div><div class="stat"><small>Total reach</small><b>24.8K</b><div class="up">Performance snapshot</div></div><div class="stat"><small>Engagement</small><b>6.4%</b><div class="up">Campaign insights</div></div></div>
+        <div class="chart"><svg viewBox="0 0 600 120" preserveAspectRatio="none"><path d="M0 95 C55 85 65 60 120 72 S205 92 255 53 S340 66 390 39 S470 55 520 25 S570 35 600 12" fill="none" stroke="#0000ff" stroke-width="3"/><path d="M0 95 C55 85 65 60 120 72 S205 92 255 53 S340 66 390 39 S470 55 520 25 S570 35 600 12 L600 120 L0 120Z" fill="#0000ff" opacity=".07"/></svg></div>
+      </div></div>
+    </div>
+  </div></section>
+  <section id="solutions"><div class="wrap"><div class="section-head"><h2>Everything starts with clarity.</h2><p>Simple tools to help you move from scattered ideas to focused marketing action.</p></div>
+    <div class="cards"><article class="card"><div class="ico">✦</div><h3>Campaign planning</h3><p>Organise your campaign ideas, goals, and next steps in one structured place.</p></article>
+    <article class="card"><div class="ico">↗</div><h3>Performance insights</h3><p>See the important signals and understand what your marketing is achieving.</p></article>
+    <article class="card"><div class="ico">◎</div><h3>Clear decisions</h3><p>Turn useful information into practical next steps for your brand and audience.</p></article></div>
+  </div></section>
+  <section class="band" id="about"><div class="wrap band-inner"><div><h2>Make your next move count.</h2><p>Less confusion. More direction. A better view of your marketing.</p></div><a class="btn" href="#contact">Start with clarity&nbsp; →</a></div></section>
+  <section id="contact"><div class="wrap"><div class="section-head"><span class="eyebrow">Indigo Market</span><h2>Build with a clearer view.</h2><p>This is the first website concept. Contact details and real product features can be added when they are ready.</p></div></div></section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#"><span class="logo">IM</span><span>Indigo Market</span></a><span>© 2026 Indigo Market. Marketing, made clearer.</span></div></footer>
+</body></html>
